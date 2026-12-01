@@ -65,4 +65,4 @@ Not implemented: analyzer, validation, config, authentication, and billing. Play
 
 ## License
 
-No license file is included in this repository.
+MIT. See LICENSE.
