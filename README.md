@@ -31,7 +31,7 @@ pnpm dev:web
 pnpm dev:worker
 ```
 
-The web app runs on http://localhost:3000.
+The web app runs on `http://localhost:3000`.
 
 ```bash
 pnpm build       # Build all packages and apps
